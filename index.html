@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杉谷拳士さんインタビュー（新レイアウト案）</title>
+<meta name="description" content="元北海道日本ハムファイターズの杉谷拳士さんが、2027年にアメリカで再び野球に挑みます。35歳、基礎ゼロから英語を始める理由と、1年後の目標を聞きました。">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   スペシャルインタビュー 新レイアウト v2
+   ・記事の中身はすべて1本の列（--col）に収め、写真・引用・箱の端を本文の端にそろえる
+   ・例外は扉だけ（写真の空色を地にした帯。写真の縁はぼかすので枠の線が出ない）
+   ・スマホ（390px）基準。768px・1024pxで広げる
+   ・ヘッダー・フッター・「ほかのインタビュー」はサイト共通部品の仮置き
+   ========================================================= */
+:root{
+  color-scheme:light;
+  --navy:#0A1E5A;--blue:#0046BE;--orange:#EE8422;--orange-dk:#D9741A;
+  --ink:#26303B;--muted:#6B7482;--line:#E1E5EB;--tint:#F3F5F7;--bg:#fff;
+  --jp:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  --en:"Mulish","Noto Sans JP",sans-serif;
+  --col:620px;          /* 読み幅。PCで1行34字前後 */
+  --g:20px;             /* 左右の余白 */
+  --fs:16px;--lh:1.9;
+  --qa:12px;            /* 質問→回答 */
+  --next:44px;          /* 回答→次の質問 */
+  --chap:96px;          /* 章と章の間 */
+}
+@media (min-width:768px){:root{--g:40px;--fs:17px;--lh:2;--qa:14px;--next:56px}}
+@media (min-width:1024px){:root{--chap:136px}}
+
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--jp);font-size:var(--fs);line-height:var(--lh);letter-spacing:.04em;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+p,figure,blockquote,dl,dd,ol,ul{margin:0}
+ol,ul{padding:0;list-style:none}
+a{color:inherit}
+h1,h2,h3,.pull p,.lede,.closing{font-feature-settings:"palt" 1;word-break:auto-phrase}
+
+/* 1本の列：記事の中の要素はすべてこれで幅と端をそろえる */
+.c{width:min(var(--col),calc(100% - var(--g)*2));margin-inline:auto}
+
+/* ---------- 下書き表示 ---------- */
+.draft{background:#FFF3E6;color:#8A4B0F;font-size:12px;line-height:1.5;text-align:center;padding:6px 12px;letter-spacing:.02em}
+
+/* ---------- サイト共通ヘッダー（仮置き） ---------- */
+.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.site-in{max-width:1200px;margin:0 auto;height:56px;padding:0 var(--g);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.site-in img{height:22px;width:auto}
+.site nav{display:none;gap:24px;font-size:13px;font-weight:500;color:var(--navy)}
+.site nav a{text-decoration:none}
+.site-cta{background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:12px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.bar{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--navy);transform-origin:0 50%;transform:scaleX(0)}
+@media (min-width:1024px){.site-in{height:68px}.site-in img{height:26px}.site nav{display:flex}.site-cta{font-size:13px;padding:10px 20px}}
+
+/* ---------- 扉：写真の空色を地の色にして、写真の縁をぼかして溶かす ---------- */
+.crumb{font-size:11px;color:var(--muted);letter-spacing:.02em;line-height:1.6}
+.crumb a{text-decoration:none}
+.crumb span{margin:0 6px;color:#A9B1BC}
+.crumb em{font-style:normal;white-space:nowrap}
+.kicker{font-family:var(--en);font-weight:800;font-size:11px;letter-spacing:.2em;color:var(--navy);opacity:.6;text-transform:uppercase}
+.fv{--sky:#9CDCFF;position:relative;background:var(--sky);overflow:hidden;isolation:isolate}
+.fv::before{content:"SUGIYA";position:absolute;z-index:0;left:-.04em;bottom:-.2em;font-family:var(--en);font-weight:800;font-size:31vw;line-height:1;letter-spacing:-.02em;color:#fff;opacity:.38;pointer-events:none}
+.fv-img{position:relative;z-index:1;margin:0;aspect-ratio:4/3}
+.fv-img img{width:100%;height:100%;object-fit:cover;object-position:46% 24%;-webkit-mask-image:linear-gradient(#000 58%,transparent 98%);mask-image:linear-gradient(#000 58%,transparent 98%)}
+.fv-txt{position:relative;z-index:2;margin-top:-64px;padding:0 var(--g) 76px}
+.tag{display:inline-block;background:var(--navy);color:#fff;font-family:var(--en);font-weight:800;font-size:10px;letter-spacing:.2em;padding:6px 12px 5px;border-radius:999px}
+.fv h1{margin:14px 0 0;font-size:27px;line-height:1.42;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.lede{margin-top:12px;font-size:15px;line-height:1.75;font-weight:500;color:var(--navy)}
+.who{margin-top:24px;padding-top:16px;border-top:1px solid rgba(10,30,90,.22);display:flex;flex-wrap:wrap;align-items:baseline;column-gap:12px;color:var(--navy)}
+.who b{font-size:20px;letter-spacing:.1em}
+.who i{font-style:normal;font-family:var(--en);font-weight:800;font-size:11px;letter-spacing:.18em;opacity:.7}
+.who small{flex-basis:100%;font-size:13px;line-height:1.7;opacity:.8}
+.with{margin-top:10px;font-size:13px;line-height:1.6;color:var(--navy)}
+.with b{display:block;margin-bottom:2px;font-family:var(--en);font-weight:800;font-size:10px;letter-spacing:.18em;opacity:.7}
+.crumb-row{padding-top:16px}
+@media (min-width:768px){
+  .fv::before{font-size:22vw}
+  .fv-img{aspect-ratio:16/9}
+  .fv-txt{margin-top:-80px;padding:0 0 96px;width:min(var(--col),calc(100% - var(--g)*2));margin-inline:auto}
+  .with b{display:inline-block;margin:0 10px 0 0}
+  .fv-txt>*{max-width:var(--col)}
+}
+@media (min-width:1024px){
+  .fv{height:clamp(560px,calc(100svh - 98px),720px)}
+  .fv::before{font-size:150px;left:max(40px,calc((100% - 1200px)/2 + 40px));bottom:-.24em;opacity:.45}
+  .fv-img{position:absolute;top:0;right:0;bottom:0;width:62%;aspect-ratio:auto}
+  .fv-img img{object-position:42% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 10%,#000 42%);mask-image:linear-gradient(90deg,transparent 0,transparent 10%,#000 42%)}
+  .fv-txt{height:100%;width:auto;max-width:1200px;margin:0 auto;padding:0 40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+  .fv-txt>*{max-width:500px}
+  .tag{font-size:11px;padding:7px 14px 6px}
+  .fv h1{margin-top:22px;font-size:clamp(38px,3.4vw,48px);line-height:1.36}
+  .fv h1{max-width:640px}
+  .lede{font-size:18px;margin-top:20px}
+  .who{margin-top:36px;padding-top:20px;width:100%}
+  .who b{font-size:22px}
+  .who small{font-size:14px}
+  .with{font-size:14px}
+  .crumb{font-size:12px}
+  .crumb-row{padding-top:20px}
+}
+
+/* ---------- リード・年表 ---------- */
+.lead{margin-top:32px;background:#EAF6FF;border-radius:4px;padding:24px 20px 18px;font-size:15px;line-height:1.75;color:var(--navy)}
+.lead p+p{margin-top:.9em}
+.meta{margin-top:18px;padding-top:12px;border-top:1px solid rgba(10,30,90,.14);font-size:12px;color:var(--navy);opacity:.75;line-height:1.7}
+.meta span+span::before{content:"／";margin:0 4px}
+.tl{margin-top:40px;border-top:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.7}
+.tl time{font-family:var(--en);font-weight:800;font-size:13px;color:var(--navy);letter-spacing:.04em}
+.tl li:last-child time,.tl li:last-child span{color:var(--orange-dk)}
+.tl li:last-child span{font-weight:700}
+@media (min-width:768px){
+  .lead{margin-top:56px;padding:32px 36px 22px;font-size:16px;line-height:1.8}
+  .tl{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;border-top:0}
+  .tl li{grid-template-columns:1fr;gap:4px;border-bottom:0;border-top:2px solid var(--line);padding:14px 0 0;font-size:14px}
+  .tl li:last-child{border-top-color:var(--orange)}
+}
+
+/* ---------- 章 ---------- */
+.ch{margin-top:var(--chap)}
+.ch-no{display:flex;align-items:center;gap:14px;font-family:var(--en);font-weight:800;font-size:11px;letter-spacing:.2em;color:var(--navy)}
+.ch-no b{font-size:28px;letter-spacing:.02em;line-height:1}
+.ch-no::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{margin:18px 0 0;font-weight:700;color:var(--navy);letter-spacing:.02em}
+h2 .say{display:block;font-size:22px;line-height:1.55}
+h2 .sub{display:block;margin-top:8px;font-size:15px;line-height:1.7;font-weight:500;color:var(--ink)}
+@media (min-width:1024px){h2 .say{font-size:28px;line-height:1.5}h2 .sub{font-size:17px;margin-top:10px}}
+
+/* 写真：列と同じ幅 */
+.fig{margin-top:32px}
+.fig img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--tint)}
+.fig figcaption{margin-top:10px;font-size:12px;line-height:1.7;color:var(--muted)}
+@media (min-width:1024px){.fig{margin-top:40px}.fig figcaption{font-size:13px}}
+
+.body{margin-top:40px}
+@media (min-width:1024px){.body{margin-top:48px}}
+
+/* 質問と回答：質問は紺の太字。印は付けず、文字の頭を本文の端にそろえる */
+.qa+.qa,.qa+.pull,.pull+.qa,.qa+.note{margin-top:var(--next)}
+.q{margin:0;font-size:var(--fs);line-height:1.75;font-weight:700;color:var(--navy);letter-spacing:.03em}
+.a{margin-top:var(--qa)}
+.a p+p{margin-top:1.2em}
+
+/* 本人の一言：2章・4章の2か所だけ */
+.pull{padding:24px 0;border-top:1px solid var(--navy);border-bottom:1px solid var(--line)}
+.pull p{font-size:20px;line-height:1.65;font-weight:700;color:var(--navy);letter-spacing:.03em}
+@media (min-width:1024px){.pull{padding:32px 0}.pull p{font-size:25px}}
+
+/* 中の案内：オレンジは使わない */
+.note{background:var(--tint);border-radius:4px;padding:18px 20px;font-size:14px;line-height:1.75}
+.note a{display:inline-block;margin-top:6px;color:var(--blue);font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;line-height:1.5}
+@media (min-width:768px){.note{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 24px}.note p{flex:1 1 auto}.note a{flex:none;margin-top:0;white-space:nowrap}}
+
+/* 締め：2人の写真→略歴→一言→予約 */
+.end{margin-top:40px}
+@media (min-width:1024px){.end{margin-top:48px}}
+.bio{margin-top:40px;background:var(--tint);border-radius:4px;padding:24px 20px 4px}
+.person{padding:20px 0;border-top:1px solid var(--line)}
+.bio .kicker+.person{border-top:0;padding-top:16px}
+.person-head{display:flex;align-items:center;gap:14px}
+.person-head img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+.person-name{margin:0;font-size:18px;line-height:1.4;font-weight:700;color:var(--navy);letter-spacing:.08em}
+.person-name small{display:block;margin-top:2px;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--muted)}
+.person-name i{font-style:normal;margin-left:8px;font-family:var(--en);font-weight:800;letter-spacing:.16em}
+.person p{margin-top:14px;font-size:14px;line-height:1.85}
+@media (min-width:768px){.bio{padding:28px 32px 8px}.person-head img{width:64px;height:64px}.person p{font-size:15px}}
+
+.closing{margin-top:64px;font-size:18px;line-height:1.8;font-weight:700;color:var(--navy);text-align:center}
+@media (min-width:1024px){.closing{margin-top:80px;font-size:22px}}
+
+.cta{margin-top:28px;border:2px solid var(--navy);border-radius:6px;padding:32px 20px 28px;text-align:center}
+.cta-top{font-size:13px;font-weight:700;color:var(--navy);letter-spacing:.06em}
+.cta h2{margin-top:6px;font-size:22px;line-height:1.5}
+.cta ul{margin:20px auto 0;display:grid;gap:6px;width:fit-content;text-align:left}
+.cta li{position:relative;padding-left:24px;font-size:14px;font-weight:500;line-height:1.7;color:var(--navy)}
+.cta li::before{content:"";position:absolute;left:3px;top:.55em;width:11px;height:6px;border-left:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(-45deg)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:400px;margin:24px auto 0;background:var(--orange);color:#fff;font-weight:700;font-size:16px;letter-spacing:.04em;text-decoration:none;white-space:nowrap;border-radius:999px;padding:16px 16px;box-shadow:0 4px 0 var(--orange-dk);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--orange-dk)}
+.btn:focus-visible,.note a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn svg{width:14px;height:14px;flex:none}
+.cta-note{margin-top:10px;font-size:12px;color:var(--muted)}
+@media (min-width:768px){.cta{padding:44px 40px 36px}.cta h2{font-size:28px}.cta ul{grid-template-columns:repeat(2,auto);column-gap:40px}.cta li{font-size:15px}.btn{font-size:17px;padding:18px 24px}}
+
+/* ---------- ほかのインタビュー（共通部品の仮置き） ---------- */
+.more{margin-top:120px;padding:56px 0 64px;background:var(--tint)}
+.more h2{margin:6px 0 20px;font-size:19px}
+.cards{display:grid;gap:12px}
+.card{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:stretch;gap:16px;background:#fff;border-radius:4px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.card img{width:120px;height:100%;min-height:96px;object-fit:cover}
+.card p{align-self:center;padding:14px 16px 14px 0;font-size:13px;line-height:1.7}
+.card b{display:block;font-size:14px;color:var(--navy)}
+@media (min-width:768px){.more h2{font-size:22px}.card{grid-template-columns:200px minmax(0,1fr)}.card img{width:200px;min-height:120px}.card p{font-size:14px}.card b{font-size:15px}}
+
+.foot{background:#081648;color:#C9D3EA;font-size:12px;padding:40px var(--g);text-align:center}
+
+/* スマホの固定予約ボタン：扉を過ぎたら出し、最後の予約枠が見えたら隠す */
+.float{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;transform:translateY(150%);transition:transform .25s}
+.float.on{transform:none}
+.float .btn{margin:0 auto;box-shadow:0 6px 18px rgba(10,30,90,.24);font-size:15px;padding:14px 16px}
+@media (min-width:1024px){.float{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float,.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<p class="draft">社内確認用の下書き（公開前・社外秘）</p>
+
+<!-- サイト共通ヘッダー（仮置き） -->
+<header class="site">
+  <div class="site-in">
+    <a href="https://englead.jp/"><img src="img/logo.svg" alt="ENGLEAD オンライン英語コーチング" width="642" height="102"></a>
+    <nav aria-label="グローバルナビゲーション">
+      <a href="https://englead.jp/course/">コース・料金</a>
+      <a href="https://englead.jp/about/">イングリードとは</a>
+      <a href="https://englead.jp/voice/">受講生の声</a>
+      <a href="https://englead.jp/coach/">コーチ紹介</a>
+      <a href="https://englead.jp/faq/">よくある質問</a>
+    </nav>
+    <a class="site-cta" href="https://englead.jp/counseling/">無料カウンセリング</a>
+  </div>
+  <div class="bar" id="bar"></div>
+</header>
+
+<main>
+<article>
+
+  <!-- 扉 -->
+  <header class="fv">
+    <figure class="fv-img"><img src="img/hero.jpg" alt="インタビューに笑顔で答える杉谷拳士さん" width="2000" height="1334" fetchpriority="high"></figure>
+    <div class="fv-txt">
+      <p class="tag">SPECIAL INTERVIEW</p>
+      <h1>「ヒーローインタビューに、<br>通訳なしで英語で答えたい」</h1>
+      <p class="lede">アメリカで再び野球に挑む杉谷拳士さん。35歳、基礎ゼロから英語を始める理由とは。</p>
+      <p class="who"><b>杉谷拳士</b><i>KENSHI SUGIYA</i><small>元プロ野球選手（北海道日本ハムファイターズ）</small></p>
+      <p class="with"><b>INTERVIEWER</b>小野伸二さん（イングリード アンバサダー）</p>
+    </div>
+  </header>
+  <div class="c crumb-row">
+    <p class="crumb"><em><a href="https://englead.jp/">英語コーチングイングリード TOP</a></em><span>›</span><em>スペシャルインタビュー</em><span>›</span><em>杉谷拳士さん</em></p>
+  </div>
+
+  <!-- リード・年表 -->
+  <div class="c">
+    <div class="lead">
+      <p>北海道日本ハムファイターズで14年間プレーし、2022年に現役を引退した杉谷拳士さん。2026年秋、アメリカで人気を集めるエンターテインメント野球のチームから指名を受け、2027年、アメリカで再びグラウンドに立つ。</p>
+      <p>その挑戦を前に新たに始めるのが、英語だ。アメリカでは、チームメイトとの会話も、試合中の細かな指示も、ファンに向けたインタビューも英語になる。これまでは基礎がないまま「雰囲気」で海外に行っていたという杉谷拳士さんは、2027年1月からイングリードで英語コーチングを受け始める。</p>
+      <p>言葉の壁に悔しさを抱えた20代のこと、35歳で一歩を踏み出すことへの迷い、そして1年後に描く姿まで、話を聞いた。</p>
+      <p class="meta"><span>取材：2026年11月</span><span>聞き手：小野伸二さん</span></p>
+    </div>
+    <ol class="tl" aria-label="杉谷拳士さんの挑戦">
+      <li><time datetime="2022">2022</time><span>北海道日本ハムファイターズで現役引退</span></li>
+      <li><time datetime="2027-01">2027.01</time><span>イングリードで英語コーチングを始める</span></li>
+      <li><time datetime="2027-09">2027.08-09</time><span>ヒーローインタビューに通訳なしで英語で答える</span></li>
+    </ol>
+  </div>
+
+  <!-- 第1章 -->
+  <section class="ch c" id="ch1" aria-labelledby="h-ch1">
+    <p class="ch-no">Chapter <b>01</b></p>
+    <h2 id="h-ch1"><span class="say">「新しい挑戦ができるという思いが溢れている」</span><span class="sub">アメリカでの再挑戦を前に、英語と向き合う</span></h2>
+    <figure class="fig">
+      <img src="img/duo.jpg" alt="向かい合って話す小野伸二さんと杉谷拳士さん" width="1240" height="698" loading="lazy">
+      <figcaption>聞き手は、イングリードのアンバサダーを務める小野伸二さん（左）</figcaption>
+    </figure>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">アメリカでもう一度プレーすることが決まりました。今の率直な気持ちを聞かせてください。</h3>
+        <div class="a"><p>新しい挑戦ができるなという思いが溢れていますね。僕はこれまで海外でプレーしたことがなかったので、これを機に英語を上達させて、いろんな国籍の方とコミュニケーションを取りたいと思っています。</p></div>
+      </div>
+      <div class="qa">
+        <h3 class="q">復帰に向けて、準備はどう進めていますか？</h3>
+        <div class="a"><p>ドラフトで指名をいただいて、2027年からプレーすることになり、トレーニングは正直最近始めたところなんです。ただ、言葉の準備は全くできていませんでした。これまでは基礎基本がないまま、いつも雰囲気で海外に行っていたので、ここからようやく始まるんだなというタイミングで、イングリードと取り組めるのはすごく嬉しいですね。</p></div>
+      </div>
+      <div class="qa">
+        <h3 class="q">現役時代、チームの外国人選手とはどうコミュニケーションを取っていましたか？</h3>
+        <div class="a">
+          <p>そもそも雰囲気で話していましたし、よくご飯にも行きました。でも、言葉の意味が少しは理解できても、話すことができないので、想いは届けられないんですよ。それが悔しいなと思いながら、なんだかんだ過ごした20代でした。</p>
+          <p>30代に入って海外に行くようになってからも、アメリカの選手を取材したいのに言葉が話せなくて、モヤモヤしていました。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第2章 -->
+  <section class="ch c" id="ch2" aria-labelledby="h-ch2">
+    <p class="ch-no">Chapter <b>02</b></p>
+    <h2 id="h-ch2"><span class="say">引退から約4年。もう一度プレーすると決めた理由</span></h2>
+    <figure class="fig">
+      <img src="img/ono.jpg" alt="笑顔で話を聞く小野伸二さん" width="1240" height="698" loading="lazy">
+      <figcaption>杉谷拳士さんの話に耳を傾ける小野伸二さん</figcaption>
+    </figure>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">もう一度選手としてプレーすると決めた理由を教えてください。</h3>
+        <div class="a">
+          <p>引退したときは、正直もうプレーすることはないだろうと思っていました。</p>
+          <p>そこからいろんなお仕事をさせていただく中で、ホノルルマラソンでは、国籍も年齢も問わずたくさんの方が沿道で応援してくださっていて、スポーツにはこういう文化もあるんだなと感じました。メジャーリーグの取材では、地域ごとにファンの熱量もスタジアムの雰囲気も全く違って、これがエンターテインメントなんだと学ぶ機会もありました。</p>
+          <p>その中で出会ったのが、今回のチームです。そのプレーを見たときに、野球にはもっとエンターテインメントの可能性があると感じたんです。日本では今、野球人口が減っているので、野球を見てくださる方を増やしたい。そんな思いから始まりました。</p>
+        </div>
+      </div>
+      <blockquote class="pull"><p>野球には、もっとエンターテインメントの可能性があると感じたんです。</p></blockquote>
+      <div class="qa">
+        <h3 class="q">アメリカでのプレーに、不安はありますか？</h3>
+        <div class="a">
+          <p>コミュニケーションを取ること自体はすごく好きなので、ご飯もそうですし、選手同士のコミュニケーションは取れると思うんです。ただ、小さなニュアンスや細かな指示が届かずに、チームに迷惑をかけてしまうんじゃないかと思っていて。</p>
+          <p>たとえば、この音楽がかかったらこのダンス、という場面では、一糸乱れぬダンスを見せなきゃいけないんです。そこで右足と左足を間違えたり、立ち位置を間違えたりすると、エンターテインメントを見に来てくださっているファンの方には目立ってしまうので、そこの不安は今すごくあります。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第3章 -->
+  <section class="ch c" id="ch3" aria-labelledby="h-ch3">
+    <p class="ch-no">Chapter <b>03</b></p>
+    <h2 id="h-ch3"><span class="say">「最初の一歩を踏み出すのが、ちょっと怖かった」</span><span class="sub">35歳、ゼロから始める英語</span></h2>
+    <figure class="fig">
+      <img src="img/ch3.jpg" alt="英語を始めることへの迷いを語る杉谷拳士さん" width="1240" height="698" loading="lazy">
+    </figure>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">英語を始めることに、迷いはありましたか？</h3>
+        <div class="a">
+          <p>正直、35歳から、何も分かっていない状態で英語の勉強を始めるのはカッコ悪いなという気持ちもあったんです。最初の一歩を踏み出すのも、ちょっと怖くて。でも今は、英語学習って年齢を問わず、いつからでもできるんだなと思っています。</p>
+          <p>学生時代も英語は勉強してきましたけど、もっと英語に触れる環境があったらよかったですし、やっておけばよかったなと思います。あの時間を返してほしいですよね。「This is」「That is」なんて使わない、使わないと思っていたら、めちゃくちゃ使うんですよ。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">今、自分なりに英語でやっていることはありますか？</h3>
+        <div class="a"><p>とにかく単語を覚えています。言葉が分からなくても、単語だけなんとか言い続ければ想いが届くかなと思っていて、それで入国審査くらいは乗り越えているんです。でもやっぱり、文法も含めて、カッコよく話したいという思いはあるんですよね。</p></div>
+      </div>
+      <aside class="note" aria-label="無料カウンセリングのご案内">
+        <p>何から始めればいいか分からない方へ。今の英語力と目標を、コーチと一緒に整理できます。</p>
+        <a href="#counseling">無料カウンセリングについて</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 第4章 -->
+  <section class="ch c" id="ch4" aria-labelledby="h-ch4">
+    <p class="ch-no">Chapter <b>04</b></p>
+    <h2 id="h-ch4"><span class="say">目標は、ヒーローインタビューに通訳なしで英語で答えること</span></h2>
+    <figure class="fig">
+      <img src="img/ch4.jpg" alt="1年後の目標を語る杉谷拳士さん" width="1240" height="698" loading="lazy">
+    </figure>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">2027年は、どんな1年になりそうですか？</h3>
+        <div class="a">
+          <p>年間60試合くらいあって、週末を中心に、おそらく半分くらいは出場します。ニューヨーク、ロサンゼルス、シカゴ、アトランタ、ボストンなど、いろんな主要都市の試合に出させていただけそうで、日本とアメリカも行ったり来たりすると思います。</p>
+          <p>試合は週に2〜3回くらいなので、空いた時間には、メジャーリーグでプレーする日本人選手のところに行って、インタビューをしたりもすると思います。せっかく英語学習もするので、外に出ないといけないなと。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">この1年で、実現したいことは何ですか？</h3>
+        <div class="a">
+          <p>2027年は、もう一度野球を楽しみたいという思いで、アメリカで頑張っていきたいです。</p>
+          <p>その中で、英語でインタビューを受ける場面もあると思うんです。通訳さんをワンクッション挟むと、やっぱり想いが届かないところが結構あったので、ヒーローインタビューを一人で英語で話したいですね。「杉谷、めちゃくちゃ話せるようになってる」と思ってもらえるように、8月、9月くらいまでに頑張りたいです。</p>
+        </div>
+      </div>
+      <blockquote class="pull"><p>英語に挑戦するのは、何歳になってもいいと思うんです。</p></blockquote>
+      <div class="qa">
+        <h3 class="q">最後に、意気込みを教えてください。</h3>
+        <div class="a">
+          <p>まずは、自分が英語学習をして、上達していく姿を皆さんに届けたいです。イングリードの皆さんと、海外で現地集合・現地解散の乾杯をするのも目標なので、そこも実現したいですね。</p>
+          <p>英語に挑戦するのは、何歳になってもいいと思うんです。最初の一歩を踏み出す勇気を、この1年間で僕が皆さんに届けられるように、活動していきたいと思います。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 締め -->
+  <div class="end c">
+    <figure class="fig">
+      <img src="img/duo-end.jpg" alt="並んで座る小野伸二さんと杉谷拳士さん" width="1240" height="698" loading="lazy">
+      <figcaption>杉谷拳士さん（右）と、聞き手の小野伸二さん（左）</figcaption>
+    </figure>
+
+    <section class="bio" aria-labelledby="h-bio">
+      <h2 class="kicker" id="h-bio" style="margin:0">Profile</h2>
+      <div class="person">
+        <div class="person-head">
+          <img src="img/face-sugiya.jpg" alt="" width="240" height="240" loading="lazy">
+          <h3 class="person-name">杉谷拳士<small>すぎや けんし<i>KENSHI SUGIYA</i></small></h3>
+        </div>
+        <p>元プロ野球選手。帝京高校では1年生から正遊撃手を務め、2008年のドラフト6位で北海道日本ハムファイターズに入団。内野も外野も守れるユーティリティとして、ムードメーカーとして、ファイターズで14年間を過ごす。2019年には、左右の両打席でのホームランをNPB史上19人目として記録した。2022年に現役を引退し、翌2023年に会社を立ち上げ、YouTube「熱スギヤch」や野球解説で活動。2026年10月、アメリカのエンターテインメント野球のチームからドラフトで指名を受け、35歳で現役復帰を決めた。2027年1月からイングリードで英語コーチングを受講する。</p>
+      </div>
+      <div class="person">
+        <div class="person-head">
+          <img src="img/face-ono.jpg" alt="" width="240" height="240" loading="lazy">
+          <h3 class="person-name">小野伸二<small>おの しんじ<i>SHINJI ONO</i></small></h3>
+        </div>
+        <p>元サッカー選手。1979年生まれ。1998年に清水商業高校から浦和レッズに入団し、同年のフランスワールドカップに最年少で出場。2001年にオランダのフェイエノールトへ移籍し、その後も浦和レッズ、ドイツのボーフム、清水エスパルス、オーストラリアのウェスタン・シドニー・ワンダラーズFC、コンサドーレ札幌、FC琉球、北海道コンサドーレ札幌でプレー。2023年12月に現役を引退し、2024年から北海道コンサドーレ札幌のアンバサダーを務める。イングリードのアンバサダーとして、英語コーチングを受講中。</p>
+      </div>
+    </section>
+
+    <p class="closing">英語の最初の一歩は、<br>今の自分を知ることから。</p>
+
+    <section class="cta" id="counseling" aria-labelledby="h-cta">
+      <p class="cta-top">＼ 0円でできる！ ／</p>
+      <h2 id="h-cta">充実の60分間カウンセリング</h2>
+      <ul>
+        <li>英語力診断テスト付き</li>
+        <li>レベルチャート表プレゼント</li>
+        <li>具体的な学習アドバイス</li>
+        <li>英語のお悩みヒアリング</li>
+      </ul>
+      <a class="btn" href="https://englead.jp/counseling/">無料カウンセリングを予約する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <p class="cta-note">30秒でカンタン予約</p>
+    </section>
+  </div>
+
+</article>
+
+<!-- ほかのインタビュー（共通部品の仮置き） -->
+<section class="more" aria-labelledby="h-more">
+  <div class="c">
+    <p class="kicker" style="margin-top:0">Interview</p>
+    <h2 id="h-more">ほかのスペシャルインタビュー</h2>
+    <div class="cards">
+      <a class="card" href="https://englead.jp/interview-onoshinji/">
+        <img src="img/card-ono.jpg" alt="小野伸二さん" width="640" height="347" loading="lazy" style="object-position:48% 20%">
+        <p><b>小野伸二さん（元サッカー選手）</b>「英語学習はサッカーと同じ」元日本代表・小野伸二が語る、天才がたどり着いた“楽しむ”ための最短ルートとは？</p>
+      </a>
+      <a class="card" href="https://englead.jp/interview-pecochan/">
+        <img src="img/card-peco.jpg" alt="pecoさん" width="640" height="347" loading="lazy" style="object-position:58% 40%">
+        <p><b>pecoさん（タレント／ブランドプロデューサー）</b>「自分の想いを英語で伝えられるって素晴らしい」コーチの愛あるサポートで英語力の成長を実感！</p>
+      </a>
+      <a class="card" href="https://englead.jp/interview-osarusan/">
+        <img src="img/card-osaru.jpg" alt="おさるさん" width="640" height="321" loading="lazy" style="object-position:44% 10%">
+        <p><b>おさるさん（YouTubeプロデューサー）</b>イングリードの英語コーチングのおかげで、英語学習の「質」と「量」を大きく改善できました！</p>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">Copyright © 2026 Morrow World Inc. All Rights Reserved.</footer>
+
+<div class="float" id="float" aria-hidden="true"><a class="btn" href="https://englead.jp/counseling/" tabindex="-1">無料カウンセリングを予約する</a></div>
+
+<script>
+{
+  const bar=document.getElementById('bar');
+  const art=document.querySelector('article');
+  const fl=document.getElementById('float');
+  const hero=document.querySelector('.fv');
+  const cta=document.getElementById('counseling');
+  let past=false,seen=false,tick=false;
+  const prog=()=>{const r=art.getBoundingClientRect();const p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));bar.style.transform='scaleX('+p+')';tick=false};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(prog)}},{passive:true});
+  prog();
+  const set=()=>{const on=past&&!seen;fl.classList.toggle('on',on);fl.setAttribute('aria-hidden',on?'false':'true');fl.querySelector('a').tabIndex=on?0:-1};
+  if('IntersectionObserver' in window){
+    const heroObs=new IntersectionObserver(es=>{es.forEach(e=>{past=!e.isIntersecting&&e.boundingClientRect.top<0});set()});heroObs.observe(hero);
+    const ctaObs=new IntersectionObserver(es=>{es.forEach(e=>{seen=e.isIntersecting||e.boundingClientRect.top<0});set()});ctaObs.observe(cta);
+  }
+}
+</script>
+</body>
+</html>

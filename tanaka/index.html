@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>田中修治さんインタビュー（新レイアウト案）</title>
+<meta name="description" content="OWNDAYS 取締役会長の田中修治さんが、海外に挑んだ理由と、AI翻訳の時代にそれでも英語を学ぶ理由、学びを続けるコツを語ります。">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   スペシャルインタビュー 新レイアウト v2
+   ・記事の中身はすべて1本の列（--col）に収め、写真・引用・箱の端を本文の端にそろえる
+   ・例外は扉だけ（写真の空色を地にした帯。写真の縁はぼかすので枠の線が出ない）
+   ・スマホ（390px）基準。768px・1024pxで広げる
+   ・ヘッダー・フッター・「ほかのインタビュー」はサイト共通部品の仮置き
+   ========================================================= */
+:root{
+  color-scheme:light;
+  --navy:#0A1E5A;--blue:#0046BE;--orange:#EE8422;--orange-dk:#D9741A;
+  --ink:#26303B;--muted:#6B7482;--line:#E1E5EB;--tint:#F3F5F7;--bg:#fff;
+  --jp:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  --en:"Mulish","Noto Sans JP",sans-serif;
+  --col:620px;          /* 読み幅。PCで1行34字前後 */
+  --g:20px;             /* 左右の余白 */
+  --fs:16px;--lh:1.9;
+  --qa:12px;            /* 質問→回答 */
+  --next:44px;          /* 回答→次の質問 */
+  --chap:96px;          /* 章と章の間 */
+}
+@media (min-width:768px){:root{--g:40px;--fs:17px;--lh:2;--qa:14px;--next:56px}}
+@media (min-width:1024px){:root{--chap:136px}}
+
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--jp);font-size:var(--fs);line-height:var(--lh);letter-spacing:.04em;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+p,figure,blockquote,dl,dd,ol,ul{margin:0}
+ol,ul{padding:0;list-style:none}
+a{color:inherit}
+h1,h2,h3,.pull p,.lede,.closing{font-feature-settings:"palt" 1;word-break:auto-phrase}
+
+/* 1本の列：記事の中の要素はすべてこれで幅と端をそろえる */
+.c{width:min(var(--col),calc(100% - var(--g)*2));margin-inline:auto}
+
+/* ---------- 下書き表示 ---------- */
+.draft{background:#FFF3E6;color:#8A4B0F;font-size:12px;line-height:1.5;text-align:center;padding:6px 12px;letter-spacing:.02em}
+
+/* ---------- サイト共通ヘッダー（仮置き） ---------- */
+.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.site-in{max-width:1200px;margin:0 auto;height:56px;padding:0 var(--g);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.site-in img{height:22px;width:auto}
+.site nav{display:none;gap:24px;font-size:13px;font-weight:500;color:var(--navy)}
+.site nav a{text-decoration:none}
+.site-cta{background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:12px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.bar{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--navy);transform-origin:0 50%;transform:scaleX(0)}
+@media (min-width:1024px){.site-in{height:68px}.site-in img{height:26px}.site nav{display:flex}.site-cta{font-size:13px;padding:10px 20px}}
+
+/* ---------- 扉：写真の空色を地の色にして、写真の縁をぼかして溶かす ---------- */
+.crumb{font-size:11px;color:var(--muted);letter-spacing:.02em;line-height:1.6}
+.crumb a{text-decoration:none}
+.crumb span{margin:0 6px;color:#A9B1BC}
+.crumb em{font-style:normal;white-space:nowrap}
+.kicker{font-family:var(--en);font-weight:800;font-size:11px;letter-spacing:.2em;color:var(--navy);opacity:.6;text-transform:uppercase}
+.fv{--sky:#9CDCFF;position:relative;background:var(--sky);overflow:hidden;isolation:isolate}
+.fv::before{content:"TANAKA";position:absolute;z-index:0;left:-.04em;bottom:-.2em;font-family:var(--en);font-weight:800;font-size:31vw;line-height:1;letter-spacing:-.02em;color:#fff;opacity:.38;pointer-events:none}
+.fv-img{position:relative;z-index:1;margin:0;aspect-ratio:4/3}
+.fv-img img{width:100%;height:100%;object-fit:cover;object-position:46% 24%;-webkit-mask-image:linear-gradient(#000 58%,transparent 98%);mask-image:linear-gradient(#000 58%,transparent 98%)}
+.fv-txt{position:relative;z-index:2;margin-top:-64px;padding:0 var(--g) 76px}
+.tag{display:inline-block;background:var(--navy);color:#fff;font-family:var(--en);font-weight:800;font-size:10px;letter-spacing:.2em;padding:6px 12px 5px;border-radius:999px}
+.fv h1{margin:14px 0 0;font-size:27px;line-height:1.42;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.lede{margin-top:12px;font-size:15px;line-height:1.75;font-weight:500;color:var(--navy)}
+.who{margin-top:24px;padding-top:16px;border-top:1px solid rgba(10,30,90,.22);display:flex;flex-wrap:wrap;align-items:baseline;column-gap:12px;color:var(--navy)}
+.who b{font-size:20px;letter-spacing:.1em}
+.who i{font-style:normal;font-family:var(--en);font-weight:800;font-size:11px;letter-spacing:.18em;opacity:.7}
+.who small{flex-basis:100%;font-size:13px;line-height:1.7;opacity:.8}
+.with{margin-top:10px;font-size:13px;line-height:1.6;color:var(--navy)}
+.with b{display:block;margin-bottom:2px;font-family:var(--en);font-weight:800;font-size:10px;letter-spacing:.18em;opacity:.7}
+.crumb-row{padding-top:16px}
+@media (min-width:768px){
+  .fv::before{font-size:22vw}
+  .fv-img{aspect-ratio:16/9}
+  .fv-txt{margin-top:-80px;padding:0 0 96px;width:min(var(--col),calc(100% - var(--g)*2));margin-inline:auto}
+  .with b{display:inline-block;margin:0 10px 0 0}
+  .fv-txt>*{max-width:var(--col)}
+}
+@media (min-width:1024px){
+  .fv{height:clamp(560px,calc(100svh - 98px),720px)}
+  .fv::before{font-size:150px;left:max(40px,calc((100% - 1200px)/2 + 40px));bottom:-.24em;opacity:.45}
+  .fv-img{position:absolute;top:0;right:0;bottom:0;width:62%;aspect-ratio:auto}
+  .fv-img img{object-position:42% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 10%,#000 42%);mask-image:linear-gradient(90deg,transparent 0,transparent 10%,#000 42%)}
+  .fv-txt{height:100%;width:auto;max-width:1200px;margin:0 auto;padding:0 40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+  .fv-txt>*{max-width:500px}
+  .tag{font-size:11px;padding:7px 14px 6px}
+  .fv h1{margin-top:22px;font-size:clamp(38px,3.4vw,48px);line-height:1.36}
+  .fv h1{max-width:640px}
+  .lede{font-size:18px;margin-top:20px}
+  .who{margin-top:36px;padding-top:20px;width:100%}
+  .who b{font-size:22px}
+  .who small{font-size:14px}
+  .with{font-size:14px}
+  .crumb{font-size:12px}
+  .crumb-row{padding-top:20px}
+}
+
+/* ---------- リード・年表 ---------- */
+.lead{margin-top:32px;background:#EAF6FF;border-radius:4px;padding:24px 20px 18px;font-size:15px;line-height:1.75;color:var(--navy)}
+.lead p+p{margin-top:.9em}
+.meta{margin-top:18px;padding-top:12px;border-top:1px solid rgba(10,30,90,.14);font-size:12px;color:var(--navy);opacity:.75;line-height:1.7}
+.meta span+span::before{content:"／";margin:0 4px}
+.tl{margin-top:40px;border-top:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.7}
+.tl time{font-family:var(--en);font-weight:800;font-size:13px;color:var(--navy);letter-spacing:.04em}
+.tl li:last-child time,.tl li:last-child span{color:var(--orange-dk)}
+.tl li:last-child span{font-weight:700}
+@media (min-width:768px){
+  .lead{margin-top:56px;padding:32px 36px 22px;font-size:16px;line-height:1.8}
+  .tl{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;border-top:0}
+  .tl li{grid-template-columns:1fr;gap:4px;border-bottom:0;border-top:2px solid var(--line);padding:14px 0 0;font-size:14px}
+  .tl li:last-child{border-top-color:var(--orange)}
+}
+
+/* ---------- 章 ---------- */
+.ch{margin-top:var(--chap)}
+.ch-no{display:flex;align-items:center;gap:14px;font-family:var(--en);font-weight:800;font-size:11px;letter-spacing:.2em;color:var(--navy)}
+.ch-no b{font-size:28px;letter-spacing:.02em;line-height:1}
+.ch-no::after{content:"";flex:1;height:1px;background:var(--line)}
+h2{margin:18px 0 0;font-weight:700;color:var(--navy);letter-spacing:.02em}
+h2 .say{display:block;font-size:22px;line-height:1.55}
+h2 .sub{display:block;margin-top:8px;font-size:15px;line-height:1.7;font-weight:500;color:var(--ink)}
+@media (min-width:1024px){h2 .say{font-size:28px;line-height:1.5}h2 .sub{font-size:17px;margin-top:10px}}
+
+/* 写真：列と同じ幅 */
+.fig{margin-top:32px}
+.fig img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--tint)}
+.fig figcaption{margin-top:10px;font-size:12px;line-height:1.7;color:var(--muted)}
+@media (min-width:1024px){.fig{margin-top:40px}.fig figcaption{font-size:13px}}
+
+.body{margin-top:40px}
+@media (min-width:1024px){.body{margin-top:48px}}
+
+/* 質問と回答：質問は紺の太字。印は付けず、文字の頭を本文の端にそろえる */
+.qa+.qa,.qa+.pull,.pull+.qa,.qa+.note,.pull+.note,.note+.qa{margin-top:var(--next)}
+.q{margin:0;font-size:var(--fs);line-height:1.75;font-weight:700;color:var(--navy);letter-spacing:.03em}
+.a{margin-top:var(--qa)}
+.a p+p{margin-top:1.2em}
+
+/* 本人の一言：2章・4章の2か所だけ */
+.pull{padding:24px 0;border-top:1px solid var(--navy);border-bottom:1px solid var(--line)}
+.pull p{font-size:20px;line-height:1.65;font-weight:700;color:var(--navy);letter-spacing:.03em}
+@media (min-width:1024px){.pull{padding:32px 0}.pull p{font-size:25px}}
+
+/* 中の案内：オレンジは使わない */
+.note{background:var(--tint);border-radius:4px;padding:18px 20px;font-size:14px;line-height:1.75}
+.note a{display:inline-block;margin-top:6px;color:var(--blue);font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;line-height:1.5}
+@media (min-width:768px){.note{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 24px}.note p{flex:1 1 auto}.note a{flex:none;margin-top:0;white-space:nowrap}}
+
+/* 締め：2人の写真→略歴→一言→予約 */
+.end{margin-top:40px}
+@media (min-width:1024px){.end{margin-top:48px}}
+.bio{margin-top:40px;background:var(--tint);border-radius:4px;padding:24px 20px 4px}
+.person{padding:20px 0;border-top:1px solid var(--line)}
+.bio .kicker+.person{border-top:0;padding-top:16px}
+.person-head{display:flex;align-items:center;gap:14px}
+.person-head img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+.person-name{margin:0;font-size:18px;line-height:1.4;font-weight:700;color:var(--navy);letter-spacing:.08em}
+.person-name small{display:block;margin-top:2px;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--muted)}
+.person-name i{font-style:normal;margin-left:8px;font-family:var(--en);font-weight:800;letter-spacing:.16em}
+.person p{margin-top:14px;font-size:14px;line-height:1.85}
+@media (min-width:768px){.bio{padding:28px 32px 8px}.person-head img{width:64px;height:64px}.person p{font-size:15px}}
+
+.closing{margin-top:64px;font-size:18px;line-height:1.8;font-weight:700;color:var(--navy);text-align:center}
+@media (min-width:1024px){.closing{margin-top:80px;font-size:22px}}
+
+.cta{margin-top:28px;border:2px solid var(--navy);border-radius:6px;padding:32px 20px 28px;text-align:center}
+.cta-top{font-size:13px;font-weight:700;color:var(--navy);letter-spacing:.06em}
+.cta h2{margin-top:6px;font-size:22px;line-height:1.5}
+.cta ul{margin:20px auto 0;display:grid;gap:6px;width:fit-content;text-align:left}
+.cta li{position:relative;padding-left:24px;font-size:14px;font-weight:500;line-height:1.7;color:var(--navy)}
+.cta li::before{content:"";position:absolute;left:3px;top:.55em;width:11px;height:6px;border-left:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(-45deg)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:400px;margin:24px auto 0;background:var(--orange);color:#fff;font-weight:700;font-size:16px;letter-spacing:.04em;text-decoration:none;white-space:nowrap;border-radius:999px;padding:16px 16px;box-shadow:0 4px 0 var(--orange-dk);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--orange-dk)}
+.btn:focus-visible,.note a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn svg{width:14px;height:14px;flex:none}
+.cta-note{margin-top:10px;font-size:12px;color:var(--muted)}
+@media (min-width:768px){.cta{padding:44px 40px 36px}.cta h2{font-size:28px}.cta ul{grid-template-columns:repeat(2,auto);column-gap:40px}.cta li{font-size:15px}.btn{font-size:17px;padding:18px 24px}}
+
+/* ---------- ほかのインタビュー（共通部品の仮置き） ---------- */
+.more{margin-top:120px;padding:56px 0 64px;background:var(--tint)}
+.more h2{margin:6px 0 20px;font-size:19px}
+.cards{display:grid;gap:12px}
+.card{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:stretch;gap:16px;background:#fff;border-radius:4px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.card img{width:120px;height:100%;min-height:96px;object-fit:cover}
+.card p{align-self:center;padding:14px 16px 14px 0;font-size:13px;line-height:1.7}
+.card b{display:block;font-size:14px;color:var(--navy)}
+@media (min-width:768px){.more h2{font-size:22px}.card{grid-template-columns:200px minmax(0,1fr)}.card img{width:200px;min-height:120px}.card p{font-size:14px}.card b{font-size:15px}}
+
+.foot{background:#081648;color:#C9D3EA;font-size:12px;padding:40px var(--g);text-align:center}
+
+/* スマホの固定予約ボタン：扉を過ぎたら出し、最後の予約枠が見えたら隠す */
+.float{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;transform:translateY(150%);transition:transform .25s}
+.float.on{transform:none}
+.float .btn{margin:0 auto;box-shadow:0 6px 18px rgba(10,30,90,.24);font-size:15px;padding:14px 16px}
+@media (min-width:1024px){.float{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float,.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<p class="draft">社内確認用の下書き（公開前・社外秘）</p>
+
+<!-- サイト共通ヘッダー（仮置き） -->
+<header class="site">
+  <div class="site-in">
+    <a href="https://englead.jp/"><img src="../img/logo.svg" alt="ENGLEAD オンライン英語コーチング" width="642" height="102"></a>
+    <nav aria-label="グローバルナビゲーション">
+      <a href="https://englead.jp/course/">コース・料金</a>
+      <a href="https://englead.jp/about/">イングリードとは</a>
+      <a href="https://englead.jp/voice/">受講生の声</a>
+      <a href="https://englead.jp/coach/">コーチ紹介</a>
+      <a href="https://englead.jp/faq/">よくある質問</a>
+    </nav>
+    <a class="site-cta" href="https://englead.jp/counseling/">無料カウンセリング</a>
+  </div>
+  <div class="bar" id="bar"></div>
+</header>
+
+<main>
+<article>
+
+  <!-- 扉 -->
+  <header class="fv">
+    <figure class="fv-img"><img src="img/hero.jpg" alt="インタビューに笑顔で答える田中修治さん" width="1600" height="1067" fetchpriority="high"></figure>
+    <div class="fv-txt">
+      <p class="tag">SPECIAL INTERVIEW</p>
+      <h1>「海外に出ない理由は、<br>やっぱり英語」</h1>
+      <p class="lede">うまくいっている社長ほど、英語で尻込みする。<br>片言でも、自分の言葉で話す人が好かれる。<br>そして海外にはロマンがある。</p>
+      <p class="who"><b>田中修治</b><i>SHUJI TANAKA</i><small>OWNDAYS 取締役会長</small></p>
+      <p class="with"><b>INTERVIEWER</b>小野伸二さん（イングリード アンバサダー）</p>
+    </div>
+  </header>
+  <div class="c crumb-row">
+    <p class="crumb"><em><a href="https://englead.jp/">英語コーチングイングリード TOP</a></em><span>›</span><em>スペシャルインタビュー</em><span>›</span><em>田中修治さん</em></p>
+  </div>
+
+  <!-- リード・年表 -->
+  <div class="c">
+    <div class="lead">
+      <p>メガネチェーン「OWNDAYS（オンデーズ）」の取締役会長、田中修治さん。経営難だった同社を2008年に引き継いで立て直し、2013年にはシンガポールへ出店。以来、アジア各地に店舗を広げてきた。</p>
+      <p>自身は「英語は得意じゃない」と言う。一方、OWNDAYSでは、海外と仕事をする社員たちがイングリードで英語を学んでいる。</p>
+      <p>AI翻訳が当たり前になりつつある今、英語を学ぶ意味はどこにあるのか。聞き手は、イングリードの受講生でもある元サッカー日本代表、小野伸二さん。</p>
+      <p class="meta"><span>取材：2026年11月</span><span>聞き手：小野伸二さん</span></p>
+    </div>
+    <ol class="tl" aria-label="田中修治さんの挑戦">
+      <li><time datetime="2008">2008</time><span>OWNDAYSの経営を引き継ぐ</span></li>
+      <li><time datetime="2013">2013</time><span>シンガポールに出店、海外展開へ</span></li>
+      <li><time>NEXT</time><span>ヨーロッパで勝負する</span></li>
+    </ol>
+  </div>
+
+  <!-- 第1章 -->
+  <section class="ch c" id="ch1" aria-labelledby="h-ch1">
+    <p class="ch-no">Chapter <b>01</b></p>
+    <h2 id="h-ch1"><span class="say">「海外に出たのは、やっぱりロマンです」</span><span class="sub">35歳、シンガポールから始まった挑戦</span></h2>
+    <figure class="fig">
+      <img src="img/duo.jpg" alt="小野伸二さんと向かい合って話す田中修治さん" width="1240" height="698" loading="lazy">
+      <figcaption>聞き手は、イングリードのアンバサダーを務める小野伸二さん（左）</figcaption>
+    </figure>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">なぜ、海外に出ようと思ったのですか？</h3>
+        <div class="a">
+          <p>それはやっぱり、ロマンですよね。</p>
+          <p>僕が20代の頃は、ちょうど同世代のサッカー選手が海外に行き始めた時期でした。野球でも、メジャーに挑戦するのが当たり前になってきていました。日本人が海外に出て戦う姿に、カッコよさというか、カタルシスのようなものを感じていたんです。会社をやりながら、いつか自分も海外で勝負したいと思うようになりました。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">海外には、もともとよく行っていたのですか？</h3>
+        <div class="a">
+          <p>初めて行ったのは20歳のときです。一緒に商売を始めた仲間たちとサイパンに行きました。今考えると何がそんなに楽しかったんだろうという感じですけど、当時の僕には大冒険でした。</p>
+          <p>それからは、お金を貯めてはあちこち出かけるようになりました。ただ、海外で戦いたいと思っても、僕はスポーツ選手でもミュージシャンでもない。そんなもやもやを、ずっと抱えていました。</p>
+          <p>30歳でOWNDAYSの経営を引き継いで、35歳になる頃には北海道から沖縄まで店ができていました。じゃあ次は、まだやっていない海外だと。シンガポールに店を出したら幸いうまくいって、そこから40歳までの5年間は、ほとんど海外にいました。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第2章 -->
+  <section class="ch c" id="ch2" aria-labelledby="h-ch2">
+    <p class="ch-no">Chapter <b>02</b></p>
+    <h2 id="h-ch2"><span class="say">「言葉より難しかったのは、文化の違い」</span><span class="sub">海外で店を広げて、見えたこと</span></h2>
+    <figure class="fig">
+      <img src="img/ono.jpg" alt="笑顔で話を聞く小野伸二さん" width="1240" height="698" loading="lazy">
+      <figcaption>田中修治さんの話に耳を傾ける小野伸二さん</figcaption>
+    </figure>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">海外展開で、一番難しかったことは何ですか？</h3>
+        <div class="a">
+          <p>言葉の壁は、それほど感じませんでした。店を出して売ること自体は、翻訳ツールを使えばなんとかなりました。難しかったのは文化です。相手の文化や価値観を知らなかったり、誤解していたりして、現地のスタッフとトラブルになることは何度もありました。</p>
+          <p>社内でもよく話すんですが、日本語がペラペラな外国の方でも、家に招いて土足で上がってこられたら、いい気はしないですよね。逆に、日本語はたどたどしくても、玄関で靴を脱いで、揃えて、お辞儀をしてから上がってくれたら、一気に好きになる。</p>
+          <p>だから海外では、自分が知らないうちに「土足で上がる」ようなことをしていないか、すごく気を遣いました。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">国ごとの常識の違いは、どう受け止めてきましたか？</h3>
+        <div class="a">
+          <p>面白いなと思っていました。ある国では豚肉が、別の国では牛肉が食べられない。日本で正しかったことが、向こうでは正しくなかったりもします。そういう違いを知るのも、海外に出る楽しさなんですよね。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第3章 -->
+  <section class="ch c" id="ch3" aria-labelledby="h-ch3">
+    <p class="ch-no">Chapter <b>03</b></p>
+    <h2 id="h-ch3"><span class="say">「片言でも、自分の言葉で」</span><span class="sub">AIが訳してくれる時代に、英語を学ぶ意味</span></h2>
+    <figure class="fig">
+      <img src="img/ch3.jpg" alt="英語を学ぶ意味について語る田中修治さん" width="1240" height="698" loading="lazy">
+    </figure>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">AI翻訳がここまで進んだ今、自分で英語を話す価値はどこにあると思いますか？</h3>
+        <div class="a">
+          <p>僕自身、英語は得意じゃないんです。仕事に追われて、腰を据えて勉強する時間を取れないまま、この歳まで来てしまいました。ただ、海外で仕事をしていると、英語ができないと話が始まらない場面は本当に多い。だから自分の子どもたちには、小さい頃から英語をやらせています。</p>
+          <p>意思疎通をするだけなら、英語はほとんど機械に置き換わると思います。計算を電卓に任せるのと同じです。それでも子どもに英語をやらせているのは、英語と日本語では考えの組み立て方が違うからです。両方を話せると、一つの物事をいろんな角度から捉えられるし、発想も広がる。学ぶ過程で、考え方が変わっていく。そこが大事なんですよ。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">意味が通じれば十分、とは考えないのですか？</h3>
+        <div class="a">
+          <p>人とのコミュニケーションは、意思が通じればそれでいいというものではないですから。さっきの靴の話と同じで、自動翻訳の流暢な日本語で話されるより、片言でも、一生懸命勉強して自分の言葉で話そうとしてくれるほうが、やっぱり好きになりますよね。</p>
+          <p>英語を仕事の道具としてだけ考えたら、「翻訳できるんだから要らないじゃん」で終わってしまう。でも人間って、車やバイクに乗れば早く着くのに、自分の足で走りたくなる。写真を撮ればいいのに、目の前の美しい景色を自分の手で描いてみたくなる。そこに、人間であることの喜びがある。</p>
+          <p>英語を学ぶのも、それと同じなんじゃないかと最近よく思います。役に立つかどうかだけじゃない。ロマンなんですよ。</p>
+        </div>
+      </div>
+      <blockquote class="pull"><p>人とのコミュニケーションは、意思が通じればそれでいいというものではない。</p></blockquote>
+    </div>
+  </section>
+
+  <!-- 第4章 -->
+  <section class="ch c" id="ch4" aria-labelledby="h-ch4">
+    <p class="ch-no">Chapter <b>04</b></p>
+    <h2 id="h-ch4"><span class="say">「自分が好きなことを学びなさい」</span><span class="sub">OWNDAYSの社員たちに伝えていること</span></h2>
+    <figure class="fig">
+      <img src="img/wide.jpg" alt="向かい合って話す田中修治さんと小野伸二さん" width="1240" height="698" loading="lazy">
+    </figure>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">社会人の学び直しについては、どう考えていますか？</h3>
+        <div class="a">
+          <p>今は、どんな話をしていても必ずAIの話になりますよね。少し前なら「プログラミングをやったほうがいい」と言われていましたが、これからは大抵のことがAIで事足りるようになる。仕事に役立つかどうかだけで学ぶものを選ぶと、身につけたことがすぐAIに取って代わられてしまいます。</p>
+          <p>だから社員から「何を学べばいいですか」と聞かれたら、「自分が好きなこと、できるようになりたいことを学びなさい」と答えています。英語が好きで、自分の言葉で話したい。旅先で出会った人と話してみたい。そういう気持ちで学ぶなら、「仕事はAIがあるから英語は要らない」と言われても、別にいいじゃないですか。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">社員の方に「英語を勉強しなさい」と言うわけではないのですね。</h3>
+        <div class="a">
+          <p>でも、英語を話したいという人は、10人いたら5人はいますけどね。</p>
+          <p>今は街を歩けば外国の方がたくさんいますし、話せたらいいのにと感じることも多いと思います。好きな映画や洋楽を、英語のまま味わいたいという人もいる。そういう気持ちは素晴らしいと思いますし、そのために自分の時間を使って勉強するのは、すごくいい経験ですよね。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">OWNDAYSでは、海外と仕事をする社員の方がイングリードで英語を学んでいます。田中修治さんは、イングリードをどう見ていますか？</h3>
+        <div class="a">
+          <p>よくできていると思います。教え方がすごく進化していますよね。僕は格闘技やスポーツが好きなんですが、若い頃に教わったことを振り返ると、あれは何だったんだろうと思うことがあります。今はYouTubeで何でも見られて、学び方そのものが変わりました。</p>
+          <p>英語も同じで、学校で習った「This is a pen」の発音は何だったんだろうと思います。今の英語学習を見ていると隔世の感があって、中学生のときにこういう学び方に出会いたかったですね。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">イングリードに期待することは何ですか？</h3>
+        <div class="a">
+          <p>やっぱり結果ですね。実際に使える英語、仕事の武器になる英語を学べるところだと思っています。だから、うちの社員たちも学んでいます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第5章 -->
+  <section class="ch c" id="ch5" aria-labelledby="h-ch5">
+    <p class="ch-no">Chapter <b>05</b></p>
+    <h2 id="h-ch5"><span class="say">「ハードルは最低限まで下げる。その代わり、絶対にやる」</span><span class="sub">大人が学び続けるコツ</span></h2>
+    <figure class="fig">
+      <img src="img/ch4.jpg" alt="学びを続けるコツを笑顔で語る田中修治さん" width="1240" height="698" loading="lazy">
+    </figure>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">学びたい気持ちはあっても、一歩を踏み出せない人には、どんな言葉をかけますか？</h3>
+        <div class="a">
+          <p>ハードルを上げすぎないことですね。僕は昔、人に教わって、毎日必ず腕立て伏せを1回やると決めました。1回でいいんです。その代わり、熱があっても疲れていても、必ずやる。調子がいい日は、2回、3回、10回と自然に増えていきます。歯磨きと同じで、習慣にしてしまう。</p>
+          <p>調子がいい日だけ100回やって、そのあと1週間やらないくらいなら、1日1回でも毎日続けたほうが、結果は出ますから。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">英語の場合は、どうでしょうか？</h3>
+        <div class="a">
+          <p>1日1単語、覚えられなくてもいいから10回口に出す。それくらいでいいんです。大事なのは、それを365日欠かさないこと。乗ってくれば、30回、50回になったり、2単語、3単語になったりするかもしれません。</p>
+          <p>習慣の力は、本当に強いですよ。何かを始めるときは、まずできる限り低いところまでハードルを下げて、どんなに体調が悪くてもやる、というルールにしています。コツコツ続けていると、振り返ったときに「意外とこんなところまで来たんだ」と思える。複利みたいなものですね。</p>
+        </div>
+      </div>
+      <blockquote class="pull"><p>1回でいい。その代わり、必ずやる。</p></blockquote>
+      <aside class="note" aria-label="無料カウンセリングのご案内">
+        <p>一歩を踏み出したい方へ。今の英語力と目標を、無料カウンセリングで整理できます。</p>
+        <a href="#counseling">無料カウンセリングについて</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 第6章 -->
+  <section class="ch c" id="ch6" aria-labelledby="h-ch6">
+    <p class="ch-no">Chapter <b>06</b></p>
+    <h2 id="h-ch6"><span class="say">「最後は、ヨーロッパで勝ちたい」</span><span class="sub">これからのロマン</span></h2>
+    <div class="body">
+      <div class="qa">
+        <h3 class="q">日本のビジネスパーソンに、伝えたいことはありますか？</h3>
+        <div class="a">
+          <p>偉そうに言える立場ではないんですけど、もっと海外に出てほしいですね。日本のサッカーも、最初に海外へ渡った選手たちが道を切り開いて、後に続く選手が増えたことで、全体のレベルが上がりましたよね。僕も海外に店を出して会社が大きく伸びたので、「みんなも来いよ」と思っていました。でも、意外と来ない。</p>
+          <p>海外に出て、もちろんお金も稼ぎました。でもそれ以上に、自分たちがつくったものがいろんな国で買われて、あちこちでブームになっていく。その楽しさを、もっと多くの人に味わってほしいんです。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">なぜ、後に続く人が少ないのでしょうか？</h3>
+        <div class="a">
+          <p>やっぱり英語ですよ。日本である程度うまくいっている社長には、なぜか英語にコンプレックスを持っている人が多い。いざ海外となると、言葉が話せないことを気にして、急に尻込みしてしまう。僕はたまたま、話せなくても気後れしない性格だったので、勢いで出ていけましたけど。</p>
+        </div>
+      </div>
+      <div class="qa">
+        <h3 class="q">最後に、田中修治さん自身のこれからのロマンを聞かせてください。</h3>
+        <div class="a">
+          <p>もうすぐ50代なので、もう一度新しい会社をつくって、海外に挑戦したいんですよ。狙いはヨーロッパです。</p>
+          <p>OWNDAYSの海外店舗は、シンガポールや台湾、タイ、ベトナム、カンボジア、フィリピンなど、ほとんどがアジアです。アメリカやヨーロッパでは、まだ勝てていません。アジア人として、最後はアメリカとヨーロッパで勝ちたい。向こうをあっと言わせたいという気持ちは、昔から変わらないですね。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 締め -->
+  <div class="end c">
+    <figure class="fig">
+      <img src="img/duo-end.jpg" alt="並んで座る小野伸二さんと田中修治さん" width="1240" height="698" loading="lazy">
+      <figcaption>田中修治さん（右）と、聞き手の小野伸二さん（左）</figcaption>
+    </figure>
+
+    <section class="bio" aria-labelledby="h-bio">
+      <h2 class="kicker" id="h-bio" style="margin:0">Profile</h2>
+      <div class="person">
+        <div class="person-head">
+          <img src="img/face-tanaka.jpg" alt="" width="256" height="256" loading="lazy">
+          <h3 class="person-name">田中修治<small>たなか しゅうじ<i>SHUJI TANAKA</i></small></h3>
+        </div>
+        <p>OWNDAYS 取締役会長。1977年生まれ。2008年、経営難にあったメガネチェーンOWNDAYSの経営を引き継ぎ、代表取締役社長として再建に取り組む。2013年のシンガポール出店を皮切りに海外展開を進め、アジアを中心に店舗を広げる。代表取締役会長を経て、2025年4月から取締役会長。再建の経緯を描いた自著の小説に『破天荒フェニックス オンデーズ再生物語』がある。</p>
+      </div>
+      <div class="person">
+        <div class="person-head">
+          <img src="../img/face-ono.jpg" alt="" width="240" height="240" loading="lazy">
+          <h3 class="person-name">小野伸二<small>おの しんじ<i>SHINJI ONO</i></small></h3>
+        </div>
+        <p>元サッカー選手。1979年生まれ。1998年に清水商業高校から浦和レッズに入団し、同年のフランスワールドカップに日本代表最年少で出場。2001年にオランダのフェイエノールトへ移籍し、その後も浦和レッズ、ドイツのボーフム、清水エスパルス、オーストラリアのウェスタン・シドニー・ワンダラーズFC、コンサドーレ札幌、FC琉球、北海道コンサドーレ札幌でプレー。2023年12月に現役を引退し、2024年から北海道コンサドーレ札幌のアンバサダーを務める。イングリードのアンバサダーとして、英語コーチングを受講中。</p>
+      </div>
+    </section>
+
+    <p class="closing">英語の最初の一歩は、<br>今の自分を知ることから。</p>
+
+    <section class="cta" id="counseling" aria-labelledby="h-cta">
+      <p class="cta-top">＼ 0円でできる！ ／</p>
+      <h2 id="h-cta">充実の60分間カウンセリング</h2>
+      <ul>
+        <li>英語力診断テスト付き</li>
+        <li>レベルチャート表プレゼント</li>
+        <li>具体的な学習アドバイス</li>
+        <li>英語のお悩みヒアリング</li>
+      </ul>
+      <a class="btn" href="https://englead.jp/counseling/">無料カウンセリングを予約する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <p class="cta-note">30秒でカンタン予約</p>
+    </section>
+  </div>
+
+</article>
+
+<!-- ほかのインタビュー（共通部品の仮置き） -->
+<section class="more" aria-labelledby="h-more">
+  <div class="c">
+    <p class="kicker" style="margin-top:0">Interview</p>
+    <h2 id="h-more">ほかのスペシャルインタビュー</h2>
+    <div class="cards">
+      <a class="card" href="../">
+        <img src="img/card-sugiya.jpg" alt="杉谷拳士さん" width="640" height="400" loading="lazy" style="object-position:55% 40%">
+        <p><b>杉谷拳士さん（元プロ野球選手）</b>「ヒーローインタビューに、通訳なしで英語で答えたい」アメリカで再び野球に挑む杉谷拳士が語る、35歳・基礎ゼロから英語を始める理由とは？</p>
+      </a>
+      <a class="card" href="https://englead.jp/interview-onoshinji/">
+        <img src="img/card-ono.jpg" alt="小野伸二さん" width="640" height="400" loading="lazy" style="object-position:50% 30%">
+        <p><b>小野伸二さん（元サッカー選手）</b>「英語学習はサッカーと同じ」元日本代表・小野伸二が語る、天才がたどり着いた“楽しむ”ための最短ルートとは？</p>
+      </a>
+      <a class="card" href="https://englead.jp/interview-pecochan/">
+        <img src="img/card-peco.jpg" alt="pecoさん" width="640" height="400" loading="lazy" style="object-position:55% 30%">
+        <p><b>pecoさん（タレント／ブランドプロデューサー）</b>「自分の想いを英語で伝えられるって素晴らしい」コーチの愛あるサポートで英語力の成長を実感！</p>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">Copyright © 2026 Morrow World Inc. All Rights Reserved.</footer>
+
+<div class="float" id="float" aria-hidden="true"><a class="btn" href="https://englead.jp/counseling/" tabindex="-1">無料カウンセリングを予約する</a></div>
+
+<script>
+{
+  const bar=document.getElementById('bar');
+  const art=document.querySelector('article');
+  const fl=document.getElementById('float');
+  const hero=document.querySelector('.fv');
+  const cta=document.getElementById('counseling');
+  let past=false,seen=false,tick=false;
+  const prog=()=>{const r=art.getBoundingClientRect();const p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));bar.style.transform='scaleX('+p+')';tick=false};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(prog)}},{passive:true});
+  prog();
+  const set=()=>{const on=past&&!seen;fl.classList.toggle('on',on);fl.setAttribute('aria-hidden',on?'false':'true');fl.querySelector('a').tabIndex=on?0:-1};
+  if('IntersectionObserver' in window){
+    const heroObs=new IntersectionObserver(es=>{es.forEach(e=>{past=!e.isIntersecting&&e.boundingClientRect.top<0});set()});heroObs.observe(hero);
+    const ctaObs=new IntersectionObserver(es=>{es.forEach(e=>{seen=e.isIntersecting||e.boundingClientRect.top<0});set()});ctaObs.observe(cta);
+  }
+}
+</script>
+</body>
+</html>
